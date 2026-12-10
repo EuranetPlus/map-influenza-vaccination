@@ -1,13 +1,12 @@
 {
-  "title": "Cé na tíortha san AE a thairgeann na hionchais fostaíochta is fearr?",
-  "subtitle": "Meastar gur 5.6% an fás fostaíochta amach anseo sna tíortha seo in 2022-2035.",
+  "title": "Cad é an ráta vacsaínithe fliú i measc daoine atá 65 bliain d'aois agus os a chionn san AE?",
+  "subtitle": "Sa bhliain 2024, vacsaíníodh 45.5% de dhaoine 65 bliain d'aois agus os a chionn san AE i gcoinne an fhliú. Bhí an ráta is airde ag Éirinn ag 75.7%, agus bhí an ráta is ísle ag an tSlóvaic ag 11.0%.",
   "textNoteDescription": "Nóta",
-  "textNote": "sdchdc",
+  "textNote": "Léiríonn na figiúirí an sciar de dhaoine 65 bliain d'aois agus os a chionn a vacsaíníodh i gcoinne an fhliú sa tréimhse tagartha do 2024. Tá na luachanna tíre a cuireadh ar fáil slánaithe go dtí an áit dheachúil amháin. Níl an clúdach iomlán don Bheilg agus don tSlóvaic; tá an raon aoise difriúil don Ghearmáin. Is meastacháin iad na figiúirí don Ostair agus do Mhálta. Tá modhanna tuairiscithe náisiúnta agus tréimhsí tagartha difriúil.",
   "textSourceDescription": "Foinse",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Faigh rochtain ar na sonraí",
-  "extraInfo_DE": "Luathaíonn an Ghearmáin Rolladh Amach Fuinnimh In-athnuaite, Dírítear 80% ar Chumhacht Ghlan faoi 2030",
-  "extraInfo_FR": "Formheasann Parlaimint na Fraince Bille um Athchóiriú an Mhór-Imirce i measc Agóidí ar fud na tíre",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Rochtain ar na sonraí",
   "legend1": "Níl aon sonraí ar fáil",
+  "customUnitLabel": "de dhaoine 65 bliain d'aois agus os a chionn",
   "tooltipExtraInfoLabel": "Cliceáil anseo"
 }
