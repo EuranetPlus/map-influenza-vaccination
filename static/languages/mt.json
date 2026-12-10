@@ -1,13 +1,12 @@
 {
-  "title": "Liema pajjiżi tal-UE joffru l-aħjar prospetti ta' impjieg?",
-  "subtitle": "It-tkabbir futur fl-impjiegi f'dawn il-pajjiżi fl-2022-2035 huwa stmat għal 5.6%.",
+  "title": "X'inhi r-rata ta' tilqim kontra l-influwenza fost persuni ta' 65 sena jew aktar fl-UE?",
+  "subtitle": "Fl-2024, 45.5% tal-persuni ta’ 65 sena jew aktar fl-UE ġew imlaqqma kontra l-influwenza. L-Irlanda rreġistrat l-ogħla rata b’75.7%, filwaqt li s-Slovakkja kellha l-inqas b’11.0%.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Iċ-ċifri juru s-sehem ta’ persuni ta’ 65 sena jew aktar imlaqqma kontra l-influwenza fil-perjodu ta’ referenza għall-2024. Il-valuri tal-pajjiż ipprovduti huma mqarrba għal post deċimali wieħed. Il-kopertura mhijiex kompluta għall-Belġju u s-Slovakkja; il-firxa tal-età tvarja għall-Ġermanja. Iċ-ċifri għall-Awstrija u Malta huma stimi. Il-metodi ta’ rappurtar nazzjonali u l-perjodi ta’ referenza jvarjaw.",
   "textSourceDescription": "Sors",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Aċċessa għad-data",
-  "extraInfo_DE": "Il-Ġermanja Tħaffef il-Ħruġ tal-Enerġija Rinnovabbli, Timmira 80% Enerġija Nadifa sal-2030",
-  "extraInfo_FR": "Il-Parlament Franċiż Japprova Abbozz ta' Liġi ta' Riforma Maġġuri fl-Immigrazzjoni Fost Protesti Nazzjonali",
+  "textSource": "L-Eurostat (2026)",
+  "linkDataAccessDescription": "Aċċessa d-dejta",
   "legend1": "L-ebda dejta disponibbli",
+  "customUnitLabel": "ta’ nies li għandhom 65 sena jew aktar",
   "tooltipExtraInfoLabel": "Ikklikkja hawn"
 }
