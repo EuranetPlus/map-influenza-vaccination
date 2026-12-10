@@ -1,13 +1,12 @@
 {
-  "title": "Mitkä EU-maat tarjoavat parhaat työllisyysnäkymät?",
-  "subtitle": "Näissä maissa tulevaisuudessa työllisyyden kasvun arvioidaan olevan 5,6 % vuosina 2022-2035.",
-  "textNoteDescription": "Huom",
-  "textNote": "sdchdc",
+  "title": "Mikä on influenssarokotuskattavuuden osuus yli 65-vuotiaiden keskuudessa EU:ssa?",
+  "subtitle": "Vuonna 2024 EU:ssa 45,5 % 65-vuotiaista ja sitä vanhemmista oli rokotettu influenssaa vastaan. Irlannissa rokotusaste oli korkein, 75,7 %, kun taas Slovakiassa se oli alhaisin, 11,0 %.",
+  "textNoteDescription": "Huomautus",
+  "textNote": "Luvut osoittavat influenssaa vastaan rokotettujen 65-vuotiaiden ja sitä vanhempien osuuden vuoden 2024 viitejaksolla. Toimitetut maakohtaiset arvot on pyöristetty yhteen desimaaliin. Kattavuus on puutteellinen Belgian ja Slovakian osalta; ikäjakauma eroaa Saksan osalta. Itävallan ja Maltan luvut ovat arvioita. Kansalliset raportointimenetelmät ja viitejaksot vaihtelevat.",
   "textSourceDescription": "Lähde",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Käytä tietoja",
-  "extraInfo_DE": "Saksa nopeuttaa uusiutuvan energian käyttöönottoa ja tavoittelee 80 % puhdasta sähköä vuoteen 2030 mennessä",
-  "extraInfo_FR": "Ranskan parlamentti hyväksyi suuren maahanmuuttouudistuksen valtakunnallisten mielenosoitusten keskellä",
-  "legend1": "Tietoja ei ole saatavilla",
+  "legend1": "Ei tietoja saatavilla",
+  "customUnitLabel": "yli 65-vuotiaista",
   "tooltipExtraInfoLabel": "Klikkaa tästä"
 }
