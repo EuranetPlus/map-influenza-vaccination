@@ -1,13 +1,12 @@
 {
-  "title": "Quels pays de l’UE offrent les meilleures perspectives d’emploi ?",
-  "subtitle": "La croissance future de l’emploi dans ces pays en 2022-2035 est estimée à 5,6 %.",
+  "title": "Quel est le taux de vaccination contre la grippe chez les personnes âgées de 65 ans et plus dans l'UE ?",
+  "subtitle": "En 2024, 45,5 % des personnes âgées de 65 ans et plus dans l'UE étaient vaccinées contre la grippe. L'Irlande affichait le taux le plus élevé (75,7 %), tandis que la Slovaquie présentait le taux le plus faible (11,0 %).",
   "textNoteDescription": "Note",
-  "textNote": "sdchdc",
+  "textNote": "Les chiffres indiquent la part des personnes âgées de 65 ans et plus vaccinées contre la grippe au cours de la période de référence 2024. Les valeurs par pays sont arrondies à une décimale. La couverture vaccinale est incomplète pour la Belgique et la Slovaquie ; la tranche d’âge diffère pour l’Allemagne. Les chiffres pour l’Autriche et Malte sont des estimations. Les méthodes de déclaration et les périodes de référence varient selon les pays.",
   "textSourceDescription": "Source",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accéder aux données",
-  "extraInfo_DE": "L'Allemagne accélère le déploiement des énergies renouvelables et vise 80 % d'énergie propre d'ici 2030",
-  "extraInfo_FR": "Le Parlement français approuve un important projet de loi sur la réforme de l'immigration au milieu de manifestations à l'échelle nationale",
   "legend1": "Aucune donnée disponible",
+  "customUnitLabel": "des personnes âgées de 65 ans et plus",
   "tooltipExtraInfoLabel": "Cliquez ici"
 }
