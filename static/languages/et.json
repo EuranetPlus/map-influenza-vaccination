@@ -1,13 +1,12 @@
 {
-  "title": "Millised ELi riigid pakuvad parimaid töövõimalusi?",
-  "subtitle": "Nendes riikides on edaspidine tööhõive kasv aastatel 2022–2035 hinnanguliselt 5,6%.",
+  "title": "Milline on gripi vastu vaktsineerimise määr 65-aastaste ja vanemate inimeste seas ELis?",
+  "subtitle": "2024. aastal oli ELis 45,5% 65-aastastest ja vanematest inimestest gripi vastu vaktsineeritud. Kõrgeim oli vaktsineerimismäär Iirimaal, 75,7%, samas kui madalaim oli see Slovakkias, 11,0%.",
   "textNoteDescription": "Märkus",
-  "textNote": "sdchdc",
+  "textNote": "Arvud näitavad 65-aastaste ja vanemate inimeste osakaalu, kes vaktsineeriti gripi vastu 2024. aasta võrdlusperioodil. Esitatud riikide väärtused on ümardatud ühe kümnendkohani. Belgia ja Slovakkia puhul on hõlmatus puudulik; Saksamaa puhul on vanusevahemik erinev. Austria ja Malta andmed on hinnangulised. Riiklikud aruandlusmeetodid ja võrdlusperioodid erinevad.",
   "textSourceDescription": "Allikas",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Juurdepääs andmetele",
-  "extraInfo_DE": "Saksamaa kiirendab taastuvenergia kasutuselevõttu, seab eesmärgiks 80% puhta energia kasutamise aastaks 2030",
-  "extraInfo_FR": "Prantsusmaa parlament kiitis üleriigiliste protestide taustal heaks immigratsioonireformi seaduse eelnõu",
-  "legend1": "Andmed puuduvad",
-  "tooltipExtraInfoLabel": "Klõpsake siin"
+  "legend1": "Andmed pole saadaval",
+  "customUnitLabel": "65-aastastest ja vanematest inimestest",
+  "tooltipExtraInfoLabel": "Kliki siia"
 }
