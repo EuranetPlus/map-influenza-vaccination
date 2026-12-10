@@ -1,13 +1,12 @@
 {
-  "title": "Vilka EU-länder erbjuder de bästa sysselsättningsmöjligheterna?",
-  "subtitle": "Framtida sysselsättningstillväxt i dessa länder 2022-2035 beräknas till 5,6 %.",
+  "title": "Hur stor är influensavaccinationsgraden bland personer 65 år och äldre i EU?",
+  "subtitle": "År 2024 vaccinerades 45,5 % av personerna i åldern 65 år och äldre i EU mot influensa. Irland hade den högsta andelen med 75,7 %, medan Slovakien hade den lägsta med 11,0 %.",
   "textNoteDescription": "Notera",
-  "textNote": "sdchdc",
+  "textNote": "Siffrorna visar andelen personer 65 år och äldre som vaccinerats mot influensa under referensperioden för 2024. De angivna landsvärdena är avrundade till en decimal. Täckningen är ofullständig för Belgien och Slovakien; åldersintervallet skiljer sig åt för Tyskland. Siffrorna för Österrike och Malta är uppskattningar. Nationella rapporteringsmetoder och referensperioder skiljer sig åt.",
   "textSourceDescription": "Källa",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Få åtkomst till data",
-  "extraInfo_DE": "Tyskland accelererar utbyggnaden av förnybar energi, siktar på 80 % ren kraft till 2030",
-  "extraInfo_FR": "Det franska parlamentet godkänner lagförslaget om stora invandringsreformer under rikstäckande protester",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Åtkomst till data",
   "legend1": "Inga data tillgängliga",
+  "customUnitLabel": "av personer 65 år och äldre",
   "tooltipExtraInfoLabel": "Klicka här"
 }
