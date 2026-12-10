@@ -1,13 +1,12 @@
 {
-  "title": "Care țări UE oferă cele mai bune perspective de angajare?",
-  "subtitle": "Creșterea viitoare a ocupării forței de muncă în aceste țări în perioada 2022-2035 este estimată la 5,6%.",
+  "title": "Care este rata de vaccinare antigripală în rândul persoanelor cu vârsta de 65 de ani și peste în UE?",
+  "subtitle": "În 2024, 45,5% dintre persoanele în vârstă de 65 de ani și peste din UE au fost vaccinate împotriva gripei. Irlanda a înregistrat cea mai mare rată, de 75,7%, în timp ce Slovacia a avut cea mai mică, de 11,0%.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Cifrele arată ponderea persoanelor în vârstă de 65 de ani și peste vaccinate împotriva gripei în perioada de referință pentru 2024. Valorile furnizate pentru fiecare țară sunt rotunjite la o zecimală. Acoperirea este incompletă pentru Belgia și Slovacia; intervalul de vârstă diferă pentru Germania. Cifrele pentru Austria și Malta sunt estimări. Metodele naționale de raportare și perioadele de referință diferă.",
   "textSourceDescription": "Sursă",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accesați datele",
-  "extraInfo_DE": "Germania accelerează lansarea energiei regenerabile, țintește 80% energie curată până în 2030",
-  "extraInfo_FR": "Parlamentul francez aprobă un proiect de lege major de reformă a imigrației pe fondul protestelor la nivel național",
-  "legend1": "Nu există date disponibile",
+  "legend1": "Nu sunt disponibile date",
+  "customUnitLabel": "de persoane cu vârsta de 65 de ani și peste",
   "tooltipExtraInfoLabel": "Click aici"
 }
