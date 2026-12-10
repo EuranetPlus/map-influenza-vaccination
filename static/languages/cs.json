@@ -1,13 +1,12 @@
 {
-  "title": "Které země EU nabízejí nejlepší vyhlídky na zaměstnání?",
-  "subtitle": "Budoucí růst zaměstnanosti v těchto zemích v letech 2022-2035 se odhaduje na 5,6 %.",
+  "title": "Jaká je míra proočkovanosti proti chřipce u lidí ve věku 65 let a starších v EU?",
+  "subtitle": "V roce 2024 bylo v EU proti chřipce očkováno 45,5 % osob ve věku 65 let a starších. Nejvyšší míru zaznamenalo Irsko s 75,7 %, zatímco nejnižší Slovensko s 11,0 %.",
   "textNoteDescription": "Poznámka",
-  "textNote": "sdchdc",
+  "textNote": "Údaje ukazují podíl osob ve věku 65 let a starších očkovaných proti chřipce v referenčním období roku 2024. Uvedené hodnoty pro jednotlivé země jsou zaokrouhleny na jedno desetinné místo. Pro Belgii a Slovensko je pokrytí neúplné; věkové rozpětí se liší pro Německo. Údaje pro Rakousko a Maltu jsou odhady. Národní metody hlášení a referenční období se liší.",
   "textSourceDescription": "Zdroj",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Přístup k datům",
-  "extraInfo_DE": "Německo urychluje zavádění obnovitelné energie a do roku 2030 si klade za cíl 80 % čisté energie",
-  "extraInfo_FR": "Francouzský parlament schválil návrh zákona o velké imigrační reformě uprostřed celonárodních protestů",
-  "legend1": "Nejsou k dispozici žádné údaje",
+  "legend1": "Nejsou k dispozici žádná data",
+  "customUnitLabel": "osob ve věku 65 let a starších",
   "tooltipExtraInfoLabel": "Klikněte zde"
 }
