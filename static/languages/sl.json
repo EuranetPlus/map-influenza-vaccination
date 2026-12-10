@@ -1,13 +1,12 @@
 {
-  "title": "Katere države EU ponujajo najboljše zaposlitvene možnosti?",
-  "subtitle": "Prihodnja rast zaposlenosti v teh državah v letih 2022–2035 je ocenjena na 5,6 %.",
+  "title": "Kakšna je stopnja cepljenja proti gripi med ljudmi, starimi 65 let in več, v EU?",
+  "subtitle": "Leta 2024 je bilo v EU 45,5 % ljudi, starih 65 let in več, cepljenih proti gripi. Irska je zabeležila najvišjo stopnjo, 75,7 %, Slovaška pa najnižjo, 11,0 %.",
   "textNoteDescription": "Opomba",
-  "textNote": "sdchdc",
+  "textNote": "Številke prikazujejo delež ljudi, starih 65 let in več, cepljenih proti gripi v referenčnem obdobju za leto 2024. Navedene vrednosti za države so zaokrožene na eno decimalno mesto. Za Belgijo in Slovaško je pokritost nepopolna; starostni razpon se razlikuje za Nemčijo. Podatki za Avstrijo in Malto so ocene. Nacionalne metode poročanja in referenčna obdobja se razlikujejo.",
   "textSourceDescription": "Vir",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Dostop do podatkov",
-  "extraInfo_DE": "Nemčija pospešuje uvedbo obnovljive energije, cilj je 80 % čiste energije do leta 2030",
-  "extraInfo_FR": "Francoski parlament je med protesti po vsej državi potrdil predlog zakona o veliki reformi priseljevanja",
-  "legend1": "Ni podatkov",
+  "legend1": "Ni na voljo podatkov",
+  "customUnitLabel": "ljudi, starih 65 let in več",
   "tooltipExtraInfoLabel": "Kliknite tukaj"
 }
