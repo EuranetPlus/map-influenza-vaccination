@@ -1,13 +1,12 @@
 {
-  "title": "Które kraje UE oferują najlepsze perspektywy zatrudnienia?",
-  "subtitle": "Szacuje się, że przyszły wzrost zatrudnienia w tych krajach w latach 2022–2035 wyniesie 5,6%.",
+  "title": "Jaki jest wskaźnik szczepień przeciwko grypie wśród osób w wieku 65 lat i starszych w UE?",
+  "subtitle": "W 2024 roku 45,5% osób w wieku 65 lat i starszych w UE zostało zaszczepionych przeciwko grypie. Najwyższy wskaźnik odnotowano w Irlandii – 75,7%, a najniższy na Słowacji – 11,0%.",
   "textNoteDescription": "Notatka",
-  "textNote": "sdchdc",
+  "textNote": "Dane przedstawiają odsetek osób w wieku 65 lat i starszych zaszczepionych przeciwko grypie w okresie referencyjnym 2024 r. Podane wartości dla poszczególnych krajów zaokrąglono do jednego miejsca po przecinku. Dane dla Belgii i Słowacji są niepełne; przedział wiekowy różni się w przypadku Niemiec. Dane dla Austrii i Malty są szacunkowe. Krajowe metody raportowania i okresy referencyjne różnią się.",
   "textSourceDescription": "Źródło",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Uzyskaj dostęp do danych",
-  "extraInfo_DE": "Niemcy przyspieszają wdrażanie energii odnawialnej, dążąc do 80% czystej energii do 2030 r.",
-  "extraInfo_FR": "Parlament francuski zatwierdza projekt ustawy o dużej reformie imigracyjnej w obliczu ogólnokrajowych protestów",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Dostęp do danych",
   "legend1": "Brak dostępnych danych",
+  "customUnitLabel": "osób w wieku 65 lat i starszych",
   "tooltipExtraInfoLabel": "Kliknij tutaj"
 }
