@@ -1,13 +1,12 @@
 {
-  "title": "Kuras ES valstis piedāvā vislabākās nodarbinātības izredzes?",
-  "subtitle": "Nākotnes nodarbinātības pieaugums šajās valstīs 2022.-2035.gadā tiek lēsts 5,6% apmērā.",
+  "title": "Kāds ir gripas vakcinācijas līmenis ES iedzīvotāju vidū vecumā no 65 gadiem?",
+  "subtitle": "2024. gadā 45,5 % ES iedzīvotāju vecumā no 65 gadiem bija vakcinēti pret gripu. Īrijā bija visaugstākais rādītājs — 75,7 %, bet Slovākijā — viszemākais — 11,0 %.",
   "textNoteDescription": "Piezīme",
-  "textNote": "sdchdc",
+  "textNote": "Skaitļi parāda to cilvēku īpatsvaru vecumā no 65 gadiem, kuri vakcinēti pret gripu 2024. gada atsauces periodā. Sniegtās valstu vērtības ir noapaļotas līdz vienai zīmei aiz komata. Beļģijas un Slovākijas dati nav pilnīgi; Vācijas dati par vecumu atšķiras. Austrijas un Maltas dati ir aplēses. Valstu ziņošanas metodes un atsauces periodi atšķiras.",
   "textSourceDescription": "Avots",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Piekļūstiet datiem",
-  "extraInfo_DE": "Vācija paātrina atjaunojamās enerģijas ieviešanu, paredz 80% tīras enerģijas līdz 2030. gadam",
-  "extraInfo_FR": "Francijas parlaments valsts mēroga protestu laikā apstiprina nozīmīgo imigrācijas reformas likumprojektu",
-  "legend1": "Nav pieejami dati",
+  "legend1": "Dati nav pieejami",
+  "customUnitLabel": "cilvēku vecumā no 65 gadiem un vecākiem",
   "tooltipExtraInfoLabel": "Noklikšķiniet šeit"
 }
