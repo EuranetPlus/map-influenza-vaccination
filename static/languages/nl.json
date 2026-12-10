@@ -1,13 +1,12 @@
 {
-  "title": "Welke EU-landen bieden de beste werkgelegenheidsvooruitzichten?",
-  "subtitle": "De toekomstige werkgelegenheidsgroei in deze landen in de periode 2022-2035 wordt geschat op 5,6%.",
+  "title": "Wat is het vaccinatiepercentage tegen influenza onder mensen van 65 jaar en ouder in de EU?",
+  "subtitle": "In 2024 was 45,5% van de mensen van 65 jaar en ouder in de EU gevaccineerd tegen influenza. Ierland had het hoogste percentage met 75,7%, terwijl Slowakije het laagste percentage had met 11,0%.",
   "textNoteDescription": "Opmerking",
-  "textNote": "sdchdc",
+  "textNote": "De cijfers tonen het percentage mensen van 65 jaar en ouder dat in de referentieperiode voor 2024 tegen influenza is gevaccineerd. De opgegeven landwaarden zijn afgerond op één decimaal. De vaccinatiegraad is onvolledig voor België en Slowakije; de leeftijdsgroep verschilt voor Duitsland. De cijfers voor Oostenrijk en Malta zijn schattingen. De nationale rapportagemethoden en referentieperioden verschillen.",
   "textSourceDescription": "Bron",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Toegang tot de gegevens",
-  "extraInfo_DE": "Duitsland versnelt uitrol van hernieuwbare energie, streeft naar 80% schone energie in 2030",
-  "extraInfo_FR": "Frans parlement keurt groot wetsvoorstel immigratiehervorming goed te midden van landelijke protesten",
   "legend1": "Geen gegevens beschikbaar",
+  "customUnitLabel": "van mensen van 65 jaar en ouder",
   "tooltipExtraInfoLabel": "Klik hier"
 }
